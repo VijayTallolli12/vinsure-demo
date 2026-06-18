@@ -22,7 +22,7 @@ export default function About() {
       <PageBanner
         title="About VInsure"
         text="A rural-first health insurance advisory focused on clarity, affordability, and family protection."
-        image="https://picsum.photos/seed/vinsure-about/1200/600?grayscale&blur=2"
+        image={images.rural}
       />
 
       <section className="bg-surface py-24">

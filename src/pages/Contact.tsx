@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone, Globe, MessageCircle } from "lucide-react";
-import { seo, contact } from "../data/site";
+import { images, seo, contact } from "../data/site";
 import PageBanner from "../components/PageBanner";
 import SectionHeader from "../components/ui/SectionHeader";
 import InfoSplit from "../components/ui/InfoSplit";
@@ -21,7 +21,7 @@ export default function Contact() {
       <PageBanner
         title="Contact Us"
         text="Reach VInsure for health insurance guidance, family protection planning, and claim assistance. We're here to help rural families across India."
-        image="https://picsum.photos/seed/vinsure-contact/1200/600?grayscale&blur=2"
+        image={images.hero}
       />
 
       <section className="bg-surface py-24">

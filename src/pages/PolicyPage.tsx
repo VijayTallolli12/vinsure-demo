@@ -1,6 +1,5 @@
 import { ChevronRight } from "lucide-react";
 import PageBanner from "../components/PageBanner";
-import SectionHeader from "../components/ui/SectionHeader";
 import Seo from "../components/Seo";
 
 type Section = {
@@ -163,9 +162,9 @@ const termsTocLinks = [
 function SectionCard({ section, index }: { section: Section; index: number }) {
   const isContact = section.id === "contact";
   return (
-    <div id={section.id} className="scroll-mt-24">
-      <div className="rounded-2xl bg-white p-6 shadow-card sm:p-8">
-        <div className="flex items-center gap-3">
+    <div id={section.id} className="scroll-mt-28">
+      <div className="rounded-[20px] bg-white p-6 shadow-[0_8px_24px_rgba(0,0,0,0.06)]">
+        <div className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/15 text-sm font-bold text-primary">
             {String(index + 1).padStart(2, "0")}
           </span>
@@ -236,27 +235,17 @@ export default function PolicyPage({ type }: { type: "privacy" | "terms" }) {
         path={isPrivacy ? "/privacy-policy" : "/terms-conditions"}
       />
       <PageBanner
+        label={isPrivacy ? "PRIVACY POLICY" : "TERMS & CONDITIONS"}
         title={isPrivacy ? "Privacy Policy" : "Terms & Conditions"}
         text={
           isPrivacy
-            ? "How we collect, use, and protect your personal information"
-            : "Terms governing the use of VInsure website and advisory services"
+            ? "How we collect, use, and protect your personal information. Last updated: June 2026."
+            : "Terms governing the use of VInsure website and advisory services. Last updated: June 2026."
         }
       />
-      <section className="bg-surface py-20 md:py-24">
+      <section className="bg-surface pt-12 pb-20 md:pt-16 md:pb-24">
         <div className="container-pad">
-          <SectionHeader
-            centered
-            label={isPrivacy ? "Privacy Policy" : "Terms & Conditions"}
-            title={isPrivacy ? "Your Privacy Matters" : "Terms of Use"}
-            description={
-              isPrivacy
-                ? "Last updated: June 2026"
-                : "Please read these terms carefully before using VInsure services"
-            }
-          />
-
-          <div className="mt-10 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10 xl:grid-cols-[260px_1fr] xl:gap-14">
+          <div className="mx-auto max-w-5xl lg:grid lg:grid-cols-[220px_1fr] lg:gap-6 xl:grid-cols-[260px_1fr]">
             <nav className="lg:sticky lg:top-24 lg:self-start">
               <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-ink/50">On this page</p>
               <div className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:gap-0.5 lg:pb-0">
@@ -273,10 +262,12 @@ export default function PolicyPage({ type }: { type: "privacy" | "terms" }) {
               </div>
             </nav>
 
-            <div className="mt-8 space-y-6 lg:mt-0">
-              {sections.map((section, index) => (
-                <SectionCard key={section.id} section={section} index={index} />
-              ))}
+            <div className="mt-8 lg:mt-0">
+              <div className="max-w-3xl space-y-8">
+                {sections.map((section, index) => (
+                  <SectionCard key={section.id} section={section} index={index} />
+                ))}
+              </div>
             </div>
           </div>
         </div>

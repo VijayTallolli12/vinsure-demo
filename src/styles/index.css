@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
 
 :root {
-  --font-primary: "Inter", system-ui, sans-serif;
+  --font-primary: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
 @tailwind base;
@@ -10,7 +10,7 @@
 
 :root {
   color: #1f2937;
-  background: #fafafa;
+  background: #f7f9fc;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -31,73 +31,24 @@ body {
 }
 
 ::selection {
-  background: #f5b335;
-  color: #0e1b36;
+  background: #f5b942;
+  color: #102a56;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+/* Swiper overrides */
+.swiper-pagination-bullet {
+  background: #102a56 !important;
+  opacity: 0.2 !important;
 }
-
-/* Typography utilities */
-.font-display {
-  font-family: var(--font-primary);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-.font-heading {
-  font-family: var(--font-primary);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  line-height: 1.3;
-}
-
-.font-subheading {
-  font-family: var(--font-primary);
-  font-weight: 600;
-  letter-spacing: -0.005em;
-  line-height: 1.4;
-}
-
-.font-body {
-  font-family: var(--font-primary);
-  font-weight: 400;
-  line-height: 1.6;
-}
-
-.font-nav {
-  font-family: var(--font-primary);
-  font-weight: 500;
-  line-height: 1.5;
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  background: #f5b942 !important;
 }
 
 .container-pad {
-  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  @apply mx-auto w-full max-w-7xl px-6;
 }
 
 .focus-ring {
-  @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-primary/40;
-}
-
-/* Glass card */
-.glass-card {
-  @apply bg-white/95 backdrop-blur-xl;
-}
-
-/* Section wrapper */
-.section-container {
-  @apply relative overflow-hidden rounded-[1.75rem] md:rounded-[2rem];
-}
-
-/* Hide scrollbar */
-.scrollbar-hide {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2;
 }

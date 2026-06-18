@@ -1,5 +1,6 @@
 import type { LucideIcon } from "lucide-react";
 
+/* ───── Existing types for About/Services/Contact pages ───── */
 export type NavItem = {
   label: string;
   href: string;
@@ -52,4 +53,46 @@ export type ProcessStep = {
 export type Insight = {
   title: string;
   text: string;
+};
+
+/* ───── New types for spec-based homepage sections ───── */
+export type HeroSlide = {
+  badge: string;
+  headline: string;
+  description: string;
+  image: string;
+  cta: string;
+  ctaLink: string;
+};
+
+export type HighlightItem = {
+  icon: string;
+  title: string;
+  description: string;
+};
+
+export type BenefitItem = {
+  icon: string;
+  title: string;
+  description: string;
+};
+
+export type CoverageItem = {
+  icon: string;
+  title: string;
+  description: string;
+};
+
+export type ProcessStepSpec = {
+  number: number;
+  title: string;
+  description: string;
+};
+
+export type TestimonialSpec = {
+  name: string;
+  designation: string;
+  review: string;
+  rating: number;
+  image: string;
 };

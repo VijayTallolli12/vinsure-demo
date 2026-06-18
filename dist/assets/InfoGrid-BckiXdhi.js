@@ -1,0 +1,1 @@
+import{j as i}from"./index-tW02Xi8i.js";function m({children:s,columns:d=4,gap:g="md"}){const o={2:"md:grid-cols-2",3:"md:grid-cols-2 lg:grid-cols-3",4:"md:grid-cols-2 lg:grid-cols-4"},r={sm:"gap-4",md:"gap-6",lg:"gap-8"};return i.jsx("div",{className:`grid ${r[g]} ${o[d]}`,children:s})}export{m as I};

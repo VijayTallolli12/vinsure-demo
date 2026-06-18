@@ -1,5 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
-import { seo, services } from "../data/site";
+import { images, seo, services } from "../data/site";
 import PageBanner from "../components/PageBanner";
 import SectionHeader from "../components/ui/SectionHeader";
 import CTABanner from "../components/ui/CTABanner";
@@ -13,10 +13,11 @@ export default function Services() {
       <PageBanner
         title="Our Services"
         text="Comprehensive rural health insurance solutions including family protection, advisory services, claims assistance, and village awareness programs."
-        image="https://picsum.photos/seed/vinsure-services/1200/600?grayscale&blur=2"
+        image={images.rural}
+        label="SERVICES"
       />
 
-      <section className="bg-surface py-24">
+      <section className="bg-surface py-24 pt-16 lg:pt-20">
         <div className="container-pad">
           <SectionHeader
             centered
