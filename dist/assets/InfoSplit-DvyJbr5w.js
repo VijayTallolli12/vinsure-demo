@@ -1,0 +1,1 @@
+import{j as i}from"./index-D5msKJ5x.js";function e({children:r,reverse:s}){return i.jsxs("div",{className:`grid items-center gap-12 lg:grid-cols-2 ${s?"[&>:first-child]:lg:order-2":""}`,children:[r[0],r[1]]})}export{e as I};

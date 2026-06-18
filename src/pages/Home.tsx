@@ -7,7 +7,6 @@ import BenefitsGrid from "../components/sections/BenefitsGrid";
 import CoverageSection from "../components/sections/CoverageSection";
 import ProcessSteps from "../components/sections/ProcessSteps";
 import StatsSection from "../components/sections/StatsSection";
-import TrustMetricsSection from "../components/sections/TrustMetricsSection";
 import TestimonialSection from "../components/sections/TestimonialSection";
 import FAQSection from "../components/sections/FAQSection";
 import InsightsSection from "../components/sections/InsightsSection";
@@ -26,7 +25,6 @@ export default function Home() {
       <CoverageSection />
       <ProcessSteps />
       <StatsSection />
-      <TrustMetricsSection />
       <TestimonialSection />
       <FAQSection />
       <InsightsSection />
