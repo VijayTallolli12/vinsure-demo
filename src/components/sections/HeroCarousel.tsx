@@ -69,7 +69,7 @@ export default function HeroCarousel() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, ease: "easeOut" as const }}
-            className="relative"
+            className="relative p-6"
           >
             <div className="relative">
               <div className="relative overflow-hidden rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
