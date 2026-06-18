@@ -35,6 +35,12 @@ body {
   color: #0e1b36;
 }
 
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
 /* Typography utilities */
 .font-display {
   font-family: var(--font-primary);
@@ -69,42 +75,29 @@ body {
   line-height: 1.5;
 }
 
-/* Enhanced spacing system */
-.space-section {
-  @apply py-20 lg:py-24;
-}
-
-.space-component {
-  @apply mb-16;
-}
-
-/* Premium shadows */
-.shadow-premium {
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.shadow-premium-lg {
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-}
-
-/* Consistent border radius */
-.rounded-premium {
-  border-radius: 1rem;
-}
-
-.rounded-premium-lg {
-  border-radius: 1.5rem;
-}
-
-.rounded-premium-xl {
-  border-radius: 2rem;
-}
-
 .container-pad {
   @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
 }
 
 .focus-ring {
   @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-primary/40;
+}
+
+/* Glass card */
+.glass-card {
+  @apply bg-white/95 backdrop-blur-xl;
+}
+
+/* Section wrapper */
+.section-container {
+  @apply relative overflow-hidden rounded-[1.75rem] md:rounded-[2rem];
+}
+
+/* Hide scrollbar */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }

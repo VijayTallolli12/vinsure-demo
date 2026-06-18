@@ -17,7 +17,7 @@ export default function NewsletterForm({ dark = false }: { dark?: boolean }) {
   };
 
   return (
-    <div className="relative rounded-2xl bg-white/95 shadow-premium-lg md:rounded-[1.75rem]">
+    <div className="relative rounded-2xl bg-white/95 shadow-card md:rounded-[1.75rem]">
       <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/[0.06] to-transparent md:rounded-[1.75rem]" />
       <div className="absolute -top-3 -right-3 h-20 w-20 rounded-full bg-primary/10 blur-2xl" />
       <div className="absolute -bottom-4 -left-4 h-16 w-16 rounded-full bg-secondary/[0.06] blur-xl" />

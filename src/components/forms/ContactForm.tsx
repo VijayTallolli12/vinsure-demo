@@ -24,8 +24,8 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="relative rounded-[2rem] bg-white p-8 shadow-premium-lg md:p-10">
-      <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-primary/5 to-transparent" />
+    <div className="relative rounded-[1.75rem] bg-white p-8 shadow-card md:p-10">
+      <div className="absolute inset-0 rounded-[1.75rem] bg-gradient-to-br from-primary/5 to-transparent" />
       
       <div className="relative">
         {success && (
@@ -95,7 +95,7 @@ export default function ContactForm() {
           </div>
           
           <button 
-            className="focus-ring mt-4 inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-primary px-8 text-base font-nav font-semibold text-secondary transition-all duration-300 hover:bg-[#e4a22c] hover:scale-105 shadow-premium hover:shadow-premium-lg"
+            className="focus-ring mt-4 inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-primary px-8 text-base font-nav font-semibold text-secondary transition-all duration-300 hover:bg-[#e4a22c] hover:scale-[1.03] shadow-card hover:shadow-card-hover"
             type="submit"
           >
             Send Message <Send className="h-5 w-5" />

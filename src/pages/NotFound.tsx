@@ -9,8 +9,12 @@ export default function NotFound() {
         <div>
           <p className="text-sm font-black uppercase text-primary">404</p>
           <h1 className="mt-3 text-5xl font-black sm:text-7xl">Page Not Found</h1>
-          <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-white/70">The page you are looking for may have moved. VInsure can still help you find the right health protection path.</p>
-          <div className="mt-8 flex justify-center"><ButtonLink to="/">Back To Home</ButtonLink></div>
+          <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-white/70">
+            The page you are looking for may have moved. VInsure can still help you find the right health protection path.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <ButtonLink to="/">Back To Home</ButtonLink>
+          </div>
         </div>
       </section>
     </>

@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 export default function Logo() {
   return (
     <Link to="/" className="flex items-center gap-3 focus-ring rounded-md group" aria-label="VInsure home">
-      <span className="grid h-12 w-12 place-items-center rounded-2xl bg-primary text-secondary shadow-premium transition-transform duration-300 group-hover:scale-105">
+      <span className="grid h-12 w-12 place-items-center rounded-2xl bg-primary text-secondary shadow-card transition-transform duration-300 group-hover:scale-105">
         <ShieldCheck className="h-6 w-6" aria-hidden="true" />
       </span>
       <span className="leading-tight">

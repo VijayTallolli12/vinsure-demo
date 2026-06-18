@@ -9,7 +9,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-secondary/10 bg-white/95 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-secondary/[0.04] bg-white/90 backdrop-blur-2xl">
       <div className="container-pad flex h-20 items-center justify-between">
         <Logo />
         <nav className="hidden items-center gap-10 lg:flex" aria-label="Primary navigation">
@@ -18,7 +18,7 @@ export default function Header() {
               key={item.href}
               to={item.href}
               className={({ isActive }) =>
-                `text-sm font-nav transition-all duration-200 ${isActive ? "text-secondary font-semibold" : "text-ink/70 hover:text-secondary"}`
+                `text-sm transition-all duration-200 ${isActive ? "text-secondary font-semibold" : "text-ink/70 hover:text-secondary"}`
               }
             >
               {item.label}
@@ -26,7 +26,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="hidden items-center gap-6 lg:flex">
-          <a className="flex items-center gap-2 text-sm font-nav font-semibold text-secondary" href={`tel:${contact.phone}`}>
+          <a className="flex items-center gap-2 text-sm font-semibold text-secondary" href={`tel:${contact.phone}`}>
             <div className="grid h-8 w-8 place-items-center rounded-full bg-primary/15">
               <Phone className="h-4 w-4 text-primary" aria-hidden="true" />
             </div>
@@ -51,7 +51,7 @@ export default function Header() {
                 key={item.href}
                 to={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-2xl px-5 py-4 text-base font-nav font-semibold text-secondary hover:bg-primary/15 transition-all"
+                className="rounded-2xl px-5 py-4 text-base font-semibold text-secondary hover:bg-primary/15 transition-all"
               >
                 {item.label}
               </NavLink>

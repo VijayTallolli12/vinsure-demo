@@ -27,7 +27,29 @@ export type Testimonial = {
   place: string;
   quote: string;
   service: string;
-  rating: 5;
+  rating: number;
   initials: string;
   featured?: boolean;
+};
+
+export type FAQ = {
+  q: string;
+  a: string;
+};
+
+export type WhyChooseItem = {
+  title: string;
+  text: string;
+  icon: LucideIcon;
+};
+
+export type ProcessStep = {
+  title: string;
+  text: string;
+  icon: LucideIcon;
+};
+
+export type Insight = {
+  title: string;
+  text: string;
 };

@@ -23,8 +23,8 @@ export default function QuoteForm() {
   };
 
   return (
-    <div className="relative rounded-[2rem] bg-gradient-to-br from-secondary to-[#0e1b36] p-8 shadow-premium-lg md:p-10">
-      <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-primary/10 to-transparent" />
+    <div className="relative rounded-[1.75rem] bg-gradient-to-br from-secondary to-[#0e1b36] p-8 shadow-dark md:p-10">
+      <div className="absolute inset-0 rounded-[1.75rem] bg-gradient-to-br from-primary/10 to-transparent" />
       
       <div className="relative">
         {success && (
@@ -121,7 +121,7 @@ export default function QuoteForm() {
           </div>
           
           <button 
-            className="focus-ring mt-4 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl bg-primary px-8 text-base font-nav font-semibold text-secondary transition-all duration-300 hover:bg-[#e4a22c] hover:scale-105 shadow-premium hover:shadow-premium-lg lg:w-auto lg:self-end"
+            className="focus-ring mt-4 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl bg-primary px-8 text-base font-nav font-semibold text-secondary transition-all duration-300 hover:bg-[#e4a22c] hover:scale-[1.03] shadow-card hover:shadow-card-hover lg:w-auto lg:self-end"
             type="submit"
           >
             Get Free Quote <CheckCircle2 className="h-5 w-5" />
